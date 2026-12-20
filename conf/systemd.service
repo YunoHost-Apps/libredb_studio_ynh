@@ -11,6 +11,7 @@ Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
 Environment="PATH=__PATH_WITH_NODEJS__"
 EnvironmentFile=__INSTALL_DIR__/.env
+Environment=LIBREDB_BUNDLED_PROVIDERS_DIR=__INSTALL_DIR__/providers
 ExecStart=__NODEJS_DIR__/node __INSTALL_DIR__/server.js
 Restart=on-failure
 RestartSec=5
