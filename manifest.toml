@@ -6,7 +6,7 @@ id = "libredb_studio"
 name = "LibreDB Studio"
 description.en = "Web SQL client for 18 database engines, with schema browser, ER diagrams and query editor"
 
-version = "2.5.0~ynh1"
+version = "2.6.0~ynh1"
 
 maintainers = ["yusuf-gundogdu"]
 
@@ -42,10 +42,10 @@ ram.runtime = "250M"
 
 [resources]
     [resources.sources.main]
-    amd64.url = "https://github.com/libredb/libredb-studio/releases/download/2.5.0/libredb-studio-standalone-2.5.0-linux-x64.tar.gz"
-    amd64.sha256 = "408880978859bbbf5855d0ea475eb6ea14a77bfc8e69d4caa6746ac12b1e771e"
-    arm64.url = "https://github.com/libredb/libredb-studio/releases/download/2.5.0/libredb-studio-standalone-2.5.0-linux-arm64.tar.gz"
-    arm64.sha256 = "d28e62c5518124f5741f54e02a070054abacc078415aa002ee8e614c1b471b66"
+    amd64.url = "https://github.com/libredb/libredb-studio/releases/download/2.6.0/libredb-studio-standalone-2.6.0-linux-x64.tar.gz"
+    amd64.sha256 = "80992c198ecd5c4fdcbd6c320b686a72a8fdb35b694374cb0a8c2615f26555b0"
+    arm64.url = "https://github.com/libredb/libredb-studio/releases/download/2.6.0/libredb-studio-standalone-2.6.0-linux-arm64.tar.gz"
+    arm64.sha256 = "2c9a12007ebfcc307141e6bb7d91ee46fbac3e7f10cfeafa1056a6169beb4d60"
 
     # Anchored: 28 assets are published and several share this prefix.
     autoupdate.strategy = "latest_github_release"
