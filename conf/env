@@ -9,4 +9,8 @@ HOSTNAME=127.0.0.1
 STORAGE_PROVIDER=sqlite
 STORAGE_SQLITE_PATH=__DATA_DIR__/libredb-storage.db
 
+# The database engines ship as provider packages in the payload's providers
+# directory, and LibreDB Studio reads it from this variable only.
+LIBREDB_BUNDLED_PROVIDERS_DIR=__INSTALL_DIR__/providers
+
 JWT_SECRET=__JWT_SECRET__
